@@ -1,20 +1,20 @@
 {
-  "name": "langgraph_swarm",
-  "package": "langgraph-swarm",
-  "version": "1.0.0",
-  "title": "مكتبة langgraph_swarm — مكتبة langgraph_swarm للغة APL للغة APL",
-  "description": "مكتبة langgraph_swarm للغة APL. كلمات عربية للغة APL تلف حزمة langgraph_swarm.",
-  "entry": "langgraph_swarm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langgraph-swarm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langgraph_swarm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langgraph_swarm"
+ "name": "langgraph_swarm",
+ "package": "langgraph-swarm",
+ "version": "1.0.0",
+ "title": "مكتبة langgraph_swarm للغة APL",
+ "description": "مكتبة langgraph_swarm للغة APL. كلمات عربية للغة APL تلف حزمة langgraph_swarm.",
+ "entry": "langgraph_swarm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langgraph-swarm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langgraph_swarm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langgraph_swarm"
 }
